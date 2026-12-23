@@ -56,7 +56,7 @@ export const speaking = {
   photos: [
     {
       src: "/assets/Online_workshop.jpg",
-      alt: "2-Day Online Workshop for Logity Tech",
+      alt: "2-Day Online Workshop on supervising coding agents for Logity Tech",
     },
     {
       src: "/assets/tech43-q3-2026.jpg",
