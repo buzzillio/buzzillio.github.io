@@ -86,6 +86,10 @@ export const speaking = {
       src: "/assets/Speaking_at_Google_1781544157456-CGH99UCD.jpg",
       alt: "Workshop at the SV Google Developer Group, 2024",
     },
+    {
+      src: "/assets/Online_workshop.jpg",
+      alt: "Online workshop",
+    },
   ],
 };
 
