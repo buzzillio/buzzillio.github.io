@@ -55,6 +55,10 @@ export const education = [
 export const speaking = {
   photos: [
     {
+      src: "/assets/Online_workshop.jpg",
+      alt: "2-Day Online Workshop for Logity Tech",
+    },
+    {
       src: "/assets/tech43-q3-2026.jpg",
       alt: "TECH 43 at Stanford, Autumn 2026",
     },
@@ -85,10 +89,6 @@ export const speaking = {
     {
       src: "/assets/Speaking_at_Google_1781544157456-CGH99UCD.jpg",
       alt: "Workshop at the SV Google Developer Group, 2024",
-    },
-    {
-      src: "/assets/Online_workshop.jpg",
-      alt: "Online workshop",
     },
   ],
 };
